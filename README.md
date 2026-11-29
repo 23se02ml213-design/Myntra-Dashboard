@@ -242,16 +242,15 @@ Load Myntra Data (Orders, Product Catalog, Web Catalog, Inventory)
 <div align="center">
 
 ### 🏠 Page 1 — Sales Overview
-<img src="<img width="1326" height="737" alt="page 1 sales overview" src="https://github.com/user-attachments/assets/f2b93353-4cd7-4277-b24f-91677f3949cb" />
- />
+<img width="1326" height="737" alt="page 1 sales overview" src="https://github.com/user-attachments/assets/f2b93353-4cd7-4277-b24f-91677f3949cb"/>
 
 *KPI cards, Brand / Category / City Tier slicers, and orders by city tier, category and brand*
 
 <br/>
 
 ### 📦 Page 2 — Product Analysis
-<img src="<<img width="1323" height="740" alt="page 2 product analysis" src="https://github.com/user-attachments/assets/f65d81ad-0c3c-468a-ba8e-eca7dc6864f2" />
- />
+<img width="1323" height="740" alt="page 2 product analysis" src="https://github.com/user-attachments/assets/f65d81ad-0c3c-468a-ba8e-eca7dc6864f2" />
+
 
 *Product distribution, size-wise inventory, brand & city-tier revenue, top products and order status*
 
