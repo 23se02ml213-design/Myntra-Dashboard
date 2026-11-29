@@ -385,9 +385,8 @@ Special thanks to the following resources and communities that made this project
 
 A complete walkthrough of this dashboard — data, visuals, slicers and insights — is available here:
 
-[![Watch on Google Drive](https://img.shields.io/badge/▶%20Watch-Explanation%20Video-4285F4?style=for-the-badge&logo=googledrive&logoColor=white)](ADD_YOUR_GOOGLE_DRIVE_LINK_HERE)
 
-🔗 **Link:** ADD_YOUR_GOOGLE_DRIVE_LINK_HERE
+🔗 **Link:** https://drive.google.com/file/d/1ht242az39hqdxGK1391CZUMiKVzojFgf/view?usp=sharing
 
 ---
 
